@@ -1,0 +1,7 @@
+{
+  "name": "clvector",
+  "owner": { "name": "clvector" },
+  "plugins": [
+    { "name": "clvector", "source": "./plugins/clvector", "description": "Memória do clvector no Claude Code: conector e memória automática a cada mensagem." }
+  ]
+}

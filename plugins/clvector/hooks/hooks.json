@@ -1,0 +1,7 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      { "hooks": [ { "type": "mcp_tool", "server": "plugin:clvector:clvector", "tool": "lembrar", "input": { "mensagem": "${prompt}" } } ] }
+    ]
+  }
+}
